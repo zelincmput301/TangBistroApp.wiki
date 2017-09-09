@@ -1,4 +1,4 @@
-Android side client app there will be the following sections:
+Android side client app there will be the following sections:  
 +Home  
 +Menu  
 +Promo  
